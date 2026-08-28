@@ -1,0 +1,50 @@
+Bambu Lab H2C — ArcGantry slice settings
+========================================
+Printer: Bambu Lab H2C
+Nozzle: 0.4 mm  (left or dual — plates are packed inside 292 × 312 mm)
+Process: 0.20 mm Standard @BBL H2C
+
+HOW TO PRINT
+1. Bambu Studio → Printer = H2C, 0.4 mm nozzle.
+2. File → Open → H2C_PLATE_1_PA-CF_sides.3mf  (or drop the matching .stl)
+3. Assign filament from the table below. Slice. Print.
+4. Repeat for plates 2–5.
+
+If Studio says “model has issues”, click Repair. Internal overlapping
+shells from stacked bosses are harmless after repair.
+
+PLATE 1  H2C_PLATE_1_PA-CF_sides
+  Filament: Bambu PAHT-CF  (or PETG-CF if you do not have PA)
+  Build plate: Engineering / High-Temp
+  Layer 0.20  Walls 6  Top/Bottom 5  Infill 40% gyroid
+  Brim 8 mm outer   Supports: tree, build plate only
+  PAHT-CF nozzle 300 °C, bed 80 °C, chamber 50 °C
+  PETG-CF nozzle 260 °C, bed 80 °C
+  Side plates print FOOT DOWN (already oriented). Do not lay them on the wall.
+
+PLATE 2  H2C_PLATE_2_PETG-CF_x
+  Carriage, SFU1605 nut shelf, BK12/BF12 saddles, X motor mount, Z plates
+  Filament: Bambu PETG-CF
+  Walls 5  Infill 40% gyroid  Brim 5 mm  Supports off
+
+PLATE 3  H2C_PLATE_3_PETG-CF_y
+  Dual Y motor + idler brackets, S5M mounts, tensioners
+  Same profile as plate 2.
+
+PLATE 4  H2C_PLATE_4_PETG_hardware
+  Jig, clips, keepers, covers, nut clips, bumpers, guards
+  Filament: Bambu PETG Basic or PETG HF
+  Textured PEI  Walls 4  Infill 30%  Brim Auto
+  Bumpers: swap to TPU 95A if you have it (glue stick, 0.24 mm, 4 walls).
+
+PLATE 5  H2C_PLATE_5_PETG_torch
+  Torch clamp + isolation standoffs + spark deflector
+  Filament: Bambu PETG — NEVER carbon-fiber. Needs to stay non-conductive
+  for ohmic sensing / THC.
+
+EVERY PART
+  Units: millimetres
+  First layer: 0.20 mm, 50 mm/s
+  Elephant-foot compensation: 0.15 mm (Studio default)
+  Hole max: 0.3 mm (or drill M5/M6 after)
+  Heat-set inserts after print: M5 D7, M6 D8, 250 °C iron
